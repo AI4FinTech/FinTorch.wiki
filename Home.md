@@ -12,7 +12,7 @@ Before diving into the code, we recommend familiarizing yourself with the follow
 
 - **[Coding Principles and Standards](./Coding-Principles-and-Standards):** Learn about the coding conventions, architectural guidelines, and best practices that our project adheres to. This page is essential for ensuring your contributions are consistent with our project's design and quality standards.
 
-- **[Contributor License Agreement (CLA) Flow](./Contributor-License-Agreement-CLA-Flow):** Understand the legal groundwork before contributing. This section explains how to submit your CLA, a crucial step for safeguarding your contributions and our project's integrity.
+- **[Contributor License Agreement (CLA) Flow](./Contributor-License-Agreement-(CLA)-Flow):** Understand the legal groundwork before contributing. This section explains how to submit your CLA, a crucial step for safeguarding your contributions and our project's integrity.
 
 - **[Deployment Flow](./Deployment-Flow):** Get to grips with our deployment process. This guide provides a step-by-step overview of how changes are reviewed, merged, and deployed to production, ensuring you know how and when your contributions will go live.
 
