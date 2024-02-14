@@ -2,7 +2,7 @@ This document outlines the coding principles and standards adopted in our reposi
 
 ## Automated Code Quality Checks
 
-We use [pre-commit.ci](https://pre-commit.ci) for continuous integration to automate code quality checks and fixes. This ensures that all contributions adhere to our coding standards before merging.
+We use pre-commit to automate code quality checks and fixes. This ensures that all contributions adhere to our coding standards before merging.
 
 ## Enforced Hooks
 
