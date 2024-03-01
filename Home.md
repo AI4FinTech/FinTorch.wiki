@@ -16,13 +16,25 @@ Before diving into the code, we recommend familiarizing yourself with the follow
 
 - **[Deployment Flow](./Deployment-Flow):** Get to grips with our deployment process. This guide provides a step-by-step overview of how changes are reviewed, merged, and deployed to production, ensuring you know how and when your contributions will go live.
 
-- **[Guide for Companies to Onboard the FinTorch Project](Guide-for-Companies-to-Onboard-the-FinTorch-Project):** Understand how you as a commercial company can benefit from this open-source project. 
 
 ## 🤝 Join Our Community
 
 Participating in our project is about more than just code; it's about building technology that makes a difference. We encourage you to join our community, share ideas, and collaborate openly. Your insights and feedback are invaluable in driving our project forward.
 
 If you have any questions or need further clarification on getting started, don't hesitate to reach out. We're here to help every step of the way.
+
+🌐 **Fostering Open-Source and Business Synergy**
+
+In today’s tech landscape, merging open-source collaboration with business innovation opens up vast opportunities. Our initiative embraces this by proposing a dual-repository model: an open-source MIT-licensed repository and a private one for proprietary business enhancements. This approach allows seamless integration of community contributions into business projects, enriching them with broad insights while enabling companies to maintain their competitive edge and intellectual property.
+
+We aim to harmonize the strengths of both worlds, fostering an ecosystem where shared innovation and proprietary development coexist, driving technological advancement and economic growth. Companies are invited to join this collaborative endeavor, leveraging our model to partake in open innovation, contributing to and benefiting from a future where technology is developed openly and sustainably.
+
+Join us in shaping a future where technology bridges gaps, embracing collaboration and innovation. 🚀
+
+For details see:
+
+- **[Guide for Companies to Onboard the FinTorch Project](./Guide-for-Companies-to-Onboard-the-FinTorch-Project):** Understand how you as a commercial company can benefit from this open-source project. 
+- **[Technical Guide to Clone a Public Repository into a Private Repository for FinTorch](./Technical-Guide-to-Clone-a-Public-Repository-into-a-Private-Repository-for-FinTorch):** Detailed guide on how to setup a private repository with a sync option of the public repository.
 
 **Welcome aboard, and happy coding!** 🚀
 
