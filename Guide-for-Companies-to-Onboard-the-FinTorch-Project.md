@@ -7,3 +7,7 @@ Contributions made to the open-source repository can be synchronized with the co
 This approach creates an optimal balance, enabling companies to collaborate on public projects and contribute to the collective knowledge base, all while maintaining the autonomy to develop and monetize proprietary technologies. By adopting this model, we can collaboratively tackle challenging problems, accelerate innovation, and ensure that the benefits of technological advancements are widely accessible, all while respecting and protecting the unique operational needs and contributions of each participant.
 
 Our mission is to bridge the gap between the open-source/academic world and the business sector, creating a vibrant ecosystem where shared knowledge and proprietary innovation coexist harmoniously. Through this guide, we aim to empower companies to seamlessly onboard themselves into open-source projects, contributing to a future where technology is developed openly, ethically, and sustainably, benefiting all stakeholders involved.
+
+
+## Technical guide
+For the technical guide on how to set this up see [Technical Guide to Clone a Public Repository into a Private Repository for FinTorch](Technical-Guide-to-Clone-a-Public-Repository-into-a-Private-Repository-for-FinTorch).
