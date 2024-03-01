@@ -23,7 +23,17 @@ Participating in our project is about more than just code; it's about building t
 
 If you have any questions or need further clarification on getting started, don't hesitate to reach out. We're here to help every step of the way.
 
-🌐 **Fostering Open-Source and Business Synergy**
+### 📚 **Join as an academic/open-source contributor**
+
+In the vibrant ecosystem of technological advancement, academics play a pivotal role by pushing the boundaries of knowledge and innovation. We invite scholars and researchers to contribute their groundbreaking inventions to our open-source project, transforming theoretical insights into practical applications. By implementing your discoveries here, you provide a platform for your work to be utilized, tested, and further developed by a global community of innovators.
+
+This collaboration not only amplifies the impact of academic research but also facilitates a symbiotic exchange where your scholarly contributions can inspire new technological solutions and applications. Your work will pave the way for advancements that are accessible to all, fostering an environment of continuous learning and improvement.
+
+We're committed to creating a space where academic brilliance fuels the open development of technology, enabling others to leverage and build upon your findings. Together, we can accelerate the pace of innovation, making the benefits of research widely available and contributing to the collective progress of technology.
+
+Join our mission to bridge the gap between academia and practical application, sharing your inventions to inspire and be further honed by a community dedicated to open, collaborative growth. 🚀
+
+### 🌐 **Join as a Commercial Company**
 
 In today’s tech landscape, merging open-source collaboration with business innovation opens up vast opportunities. Our initiative embraces this by proposing a dual-repository model: an open-source MIT-licensed repository and a private one for proprietary business enhancements. This approach allows seamless integration of community contributions into business projects, enriching them with broad insights while enabling companies to maintain their competitive edge and intellectual property.
 
