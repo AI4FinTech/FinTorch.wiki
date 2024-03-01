@@ -16,6 +16,8 @@ Before diving into the code, we recommend familiarizing yourself with the follow
 
 - **[Deployment Flow](./Deployment-Flow):** Get to grips with our deployment process. This guide provides a step-by-step overview of how changes are reviewed, merged, and deployed to production, ensuring you know how and when your contributions will go live.
 
+- **[Guide for Companies to Onboard the FinTorch Project](Guide-for-Companies-to-Onboard-the-FinTorch-Project):** Understand how you as a commercial company can benefit from this open-source project. 
+
 ## 🤝 Join Our Community
 
 Participating in our project is about more than just code; it's about building technology that makes a difference. We encourage you to join our community, share ideas, and collaborate openly. Your insights and feedback are invaluable in driving our project forward.
