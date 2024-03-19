@@ -4,14 +4,15 @@ This document outlines the deployment flow of the FinTorch Python package to PyP
 
 ## Deployment Triggers
 
-- **Main Branch Pushes**: Initiates the build process for every push to the `main` branch and results in a release to TestPyPI.
-- **Tag Pushes**: Triggers the publishing of the package to PyPI, assuming the push is a tag reference and results in a release to the production PyPi.
+- **Main Branch Pushes**: Initiates the build process for every push to the `main` branch, resulting in a release to TestPyPI.
+- **Tag Pushes**: Triggers the publishing of the package to PyPI, assuming the push is a tag reference.
 
 ## How to deploy
-To streamline the Python package deployment, we employ a strategic branching and tagging workflow. First, develop and refine your package code within a dedicated branch. Once thoroughly tested, merge this branch into your 'main' branch. This merge will automatically trigger a deployment to TestPyPI, facilitating rigorous testing in a pre-production environment.  If the package satisfies your quality standards, create a version tag locally using the command git tag v0.x.x (substituting your desired version). Subsequently, push this tag to your remote repository with git push --tags. This action initiates a deployment to the production version of PyPI, making your refined package accessible to the wider Python community.
+We employ a strategic branching and tagging workflow to streamline the Python package deployment. First, develop and refine your package code within a dedicated branch. Once thoroughly tested, merge this branch into your 'main' branch. This merge will automatically trigger a deployment to TestPyPI, facilitating rigorous testing in a pre-production environment.  If the package satisfies your quality standards, create a version tag locally using the command git tag v0.x.x (substituting your desired version). Subsequently, push this tag to your remote repository with git push --tags. This action initiates a deployment to the production version of PyPI, making your refined package accessible to the broader Python community.
 
 ## Jobs and Steps
-Explanation of the steps in the process.
+A detailed breakdown of what the GitHub Action pipeline is doing follows.
+
 ### 1. Build Distribution
 
 - **Environment**: Ubuntu-latest
