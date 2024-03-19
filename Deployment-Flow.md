@@ -51,3 +51,6 @@ This document outlines the deployment flow of the FinTorch Python package to PyP
 ## Conclusion
 
 This deployment flow ensures a seamless and secure release process for Python packages, incorporating best practices in build automation, package signing, and release management. By leveraging GitHub Actions, we maintain high standards of code quality and distribution integrity.
+
+# References
+- https://packaging.python.org/en/latest/guides/publishing-package-distribution-releases-using-github-actions-ci-cd-workflows/
