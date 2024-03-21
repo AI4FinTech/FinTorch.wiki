@@ -9,5 +9,8 @@ This approach creates an optimal balance, enabling companies to collaborate on p
 Our mission is to bridge the gap between the open-source/academic world and the business sector, creating a vibrant ecosystem where shared knowledge and proprietary innovation coexist harmoniously. Through this guide, we aim to empower companies to seamlessly onboard themselves into open-source projects, contributing to a future where technology is developed openly, ethically, and sustainably, benefiting all stakeholders involved.
 
 
+![FinTorch drawio](https://github.com/AI4FinTech/FinTorch/assets/437773/888cd7e8-1498-49dc-be6b-80171e7765b3)
+
+
 ## Technical guide
 For the technical guide on how to set this up see [Technical Guide to Clone a Public Repository into a Private Repository for FinTorch](Technical-Guide-to-Clone-a-Public-Repository-into-a-Private-Repository-for-FinTorch).
